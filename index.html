@@ -228,7 +228,7 @@
       console.error('act load failed', err);
       act = (await import('./acts/form-rr87.js')).default;
     }
-    document.title = `Happy Birthday, ${payload.name}!`;
+    document.title = payload.tab_title || `Happy Birthday, ${payload.name}!`;
     if (act.css) {
       const style = document.createElement('style');
       style.textContent = act.css;
